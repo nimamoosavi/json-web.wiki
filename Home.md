@@ -9,8 +9,7 @@ mongo client project , jdbc client project or micro client or your implementatio
 
 ## Structure
 
-![jwt](/images/jwt.jpeg "jwt")
-
+[[/images/jwt.jpeg | "jwt"]]
 ## methode
 BaseDTO<String> generateJwt(JwtObjReqVM jwtObjReqVM, String secretKey, SignatureAlgorithm signatureAlgorithm);
 > create a jwt with your secretKey for sign json web token
