@@ -1,7 +1,7 @@
 ### this interface used for working with json web token and implemented in json web library
 
 ### Requirements
-The library works with Java 8+, cost framework 1.0.1+ and repository implementation such as
+The library works with Java 8+, ladder framework 1.0.1+ and repository implementation such as
 mongo client project , jdbc client project or micro client or your implementation
 
 ## [FrameWork](https://github.com/nimamoosavi/core/wiki)
